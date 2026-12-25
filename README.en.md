@@ -24,6 +24,8 @@
     <br />
     <a href="README.md">中文</a> &middot; English
     <br />
+    <a href="https://zerin-emm.github.io/Best-README-Template/">Visit Website</a>
+    <br />
     <br />
     <a href="https://zerin-emm.github.io/Best-README-Template/">View Demo</a>
     &middot;
@@ -76,6 +78,8 @@ Here's why:
 Of course, no one template will serve all projects since your needs may be different. So I'll be adding more in the near future. You may also suggest changes by forking this repo and creating a pull request or opening an issue. Thanks to all the people who have contributed to expanding this template!
 
 Use the `BLANK_README.md` to get started.
+
+Visit the project website and guides: [https://zerin-emm.github.io/Best-README-Template/](https://zerin-emm.github.io/Best-README-Template/)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

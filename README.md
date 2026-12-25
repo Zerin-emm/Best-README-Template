@@ -24,6 +24,8 @@
     <br />
     中文 &middot; <a href="README.en.md">English</a>
     <br />
+    <a href="https://zerin-emm.github.io/Best-README-Template/">查看网站</a>
+    <br />
     <br />
     <a href="https://zerin-emm.github.io/Best-README-Template/">查看演示</a>
     &middot;
@@ -76,6 +78,8 @@ GitHub 上有很多优秀的 README 模板，但我一直没有找到真正符�
 当然，没有任何一份模板能满足所有项目，因为你的需求可能各不相同。所以在不久的将来，我会继续补充更多模板。你也可以通过 Fork 本仓库并提交 Pull Request，或者提交 Issue 来提出修改建议。感谢所有为扩展这份模板做出贡献的人！
 
 使用 `BLANK_README.md` 即可开始上手。
+
+项目在线网站与使用指南：[https://zerin-emm.github.io/Best-README-Template/](https://zerin-emm.github.io/Best-README-Template/)
 
 <p align="right">(<a href="#readme-top">返回顶部</a>)</p>
 
