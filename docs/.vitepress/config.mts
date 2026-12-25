@@ -17,7 +17,8 @@ export default defineConfig({
         text: '相关链接',
         items: [
           { text: '中文 README', link: 'https://github.com/Zerin-emm/Best-README-Template/blob/main/README.md' },
-          { text: '英文 README', link: 'https://github.com/Zerin-emm/Best-README-Template/blob/main/README.en.md' }
+          { text: '英文 README', link: 'https://github.com/Zerin-emm/Best-README-Template/blob/main/README.en.md' },
+          { text: 'GitHub 仓库规则（外部）', link: 'https://github.com/Zerin-emm/GitHub-Rules/blob/main/rules/archive-readme.md' }
         ]
       }
     ],
