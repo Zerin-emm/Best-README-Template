@@ -23,10 +23,11 @@
     An awesome README template to jumpstart your projects!
     <br />
     <a href="README.md">中文</a> &middot; English
-    <br />
+  </p>
+  <p align="center">
     <a href="https://zerin-emm.github.io/Best-README-Template/">Visit Website</a>
-    <br />
-    <br />
+  </p>
+  <p align="center">
     <a href="https://zerin-emm.github.io/Best-README-Template/">View Demo</a>
     &middot;
     <a href="https://github.com/Zerin-emm/Best-README-Template/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
