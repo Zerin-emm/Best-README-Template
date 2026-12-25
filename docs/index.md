@@ -18,7 +18,7 @@ hero:
 
 features:
   - title: 开箱即用
-    details: 复制 BLANK_README.md 或主 README，替换占位文字即可快速搭建项目门面。
+    details: 复制主 README（及英文版），替换占位文字即可快速搭建项目门面。
   - title: 结构完整
     details: 内置徽章、Logo、折叠目录、快速开始、路线图、参与贡献与致谢等标准模块。
   - title: 中英双语支持

@@ -14,7 +14,6 @@
 | --- | --- |
 | [README.md](https://github.com/Zerin-emm/Best-README-Template/blob/main/README.md) | 默认中文主 README |
 | [README.en.md](https://github.com/Zerin-emm/Best-README-Template/blob/main/README.en.md) | 独立英文版 README |
-| [BLANK_README.md](https://github.com/Zerin-emm/Best-README-Template/blob/main/BLANK_README.md) | 原版精简空白模板 |
 | [.github/ISSUE_TEMPLATE](https://github.com/Zerin-emm/Best-README-Template/tree/main/.github/ISSUE_TEMPLATE) | 中英双语 Bug 与功能请求模板 |
 
 ## 下一步
