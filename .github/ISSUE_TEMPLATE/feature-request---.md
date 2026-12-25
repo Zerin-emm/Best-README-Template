@@ -7,17 +7,17 @@ labels: enhancement
 ## 功能概述
 **Summary**
 
-简要说明你想要的新功能。<br />
+请简要说明你想要的新功能。  
 Brief explanation of the feature.
 
 ### 基础示例
 **Basic Example**
 
-在这里附上基础示例或相关链接。<br />
+请附上基础示例或相关链接。  
 Include a basic example or links here.
 
 ### 动机与使用场景
 **Motivation**
 
-为什么需要这个功能？它能支持哪些使用场景？预期能达到什么效果？<br />
+为什么需要这个功能？它能支持哪些使用场景？预期能达到什么效果？  
 Why are we doing this? What use cases does it support? What is the expected outcome?
