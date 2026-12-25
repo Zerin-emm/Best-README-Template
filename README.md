@@ -1,10 +1,12 @@
 <a id="readme-top"></a>
 
-[![贡献者][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![Apache-2.0 许可证][license-shield]][license-url]
+<p align="center">
+  <a href="https://github.com/github_username/repo_name/graphs/contributors"><img src="https://img.shields.io/github/contributors/github_username/repo_name.svg?style=for-the-badge" alt="贡献者"></a>
+  <a href="https://github.com/github_username/repo_name/network/members"><img src="https://img.shields.io/github/forks/github_username/repo_name.svg?style=for-the-badge" alt="Forks"></a>
+  <a href="https://github.com/github_username/repo_name/stargazers"><img src="https://img.shields.io/github/stars/github_username/repo_name.svg?style=for-the-badge" alt="Stargazers"></a>
+  <a href="https://github.com/github_username/repo_name/issues"><img src="https://img.shields.io/github/issues/github_username/repo_name.svg?style=for-the-badge" alt="Issues"></a>
+  <a href="https://github.com/github_username/repo_name/blob/main/LICENSE"><img src="https://img.shields.io/github/license/github_username/repo_name.svg?style=for-the-badge" alt="Apache-2.0 许可证"></a>
+</p>
 
 
 
@@ -258,16 +260,6 @@ npm run build
 
 
 
-[contributors-shield]: https://img.shields.io/github/contributors/github_username/repo_name.svg?style=for-the-badge
-[contributors-url]: https://github.com/github_username/repo_name/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/github_username/repo_name.svg?style=for-the-badge
-[forks-url]: https://github.com/github_username/repo_name/network/members
-[stars-shield]: https://img.shields.io/github/stars/github_username/repo_name.svg?style=for-the-badge
-[stars-url]: https://github.com/github_username/repo_name/stargazers
-[issues-shield]: https://img.shields.io/github/issues/github_username/repo_name.svg?style=for-the-badge
-[issues-url]: https://github.com/github_username/repo_name/issues
-[license-shield]: https://img.shields.io/github/license/github_username/repo_name.svg?style=for-the-badge
-[license-url]: https://github.com/github_username/repo_name/blob/main/LICENSE
 [product-screenshot]: images/screenshot.png
 [Python-badge]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
 [Python-url]: https://www.python.org/
