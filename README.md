@@ -25,7 +25,7 @@
     中文 &middot; <a href="README.en.md">English</a>
     <br />
     <br />
-    <a href="https://github.com/Zerin-emm/Best-README-Template">查看演示</a>
+    <a href="https://zerin-emm.github.io/Best-README-Template/">查看演示</a>
     &middot;
     <a href="https://github.com/Zerin-emm/Best-README-Template/issues/new?labels=bug&template=bug-report---.md">报告 Bug</a>
     &middot;

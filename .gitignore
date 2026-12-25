@@ -1,0 +1,7 @@
+# Dependencies & VitePress build output
+node_modules/
+**/node_modules/
+**/dist/
+**/cache/
+.vitepress/cache/
+.vitepress/dist/
