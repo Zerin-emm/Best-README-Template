@@ -6,7 +6,7 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![Unlicense License][license-shield]][license-url]
+[![Apache-2.0 License][license-shield]][license-url]
 
 
 
@@ -193,7 +193,7 @@ Don't forget to give the project a star! Thanks again!
 
 ## License
 
-Distributed under the Unlicense License. See `LICENSE.txt` for more information.
+Distributed under the Apache License, Version 2.0. See `LICENSE` for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -235,7 +235,7 @@ Use this space to list resources you find helpful and would like to give credit 
 [issues-shield]: https://img.shields.io/github/issues/Zerin-emm/Best-README-Template.svg?style=for-the-badge
 [issues-url]: https://github.com/Zerin-emm/Best-README-Template/issues
 [license-shield]: https://img.shields.io/github/license/Zerin-emm/Best-README-Template.svg?style=for-the-badge
-[license-url]: https://github.com/Zerin-emm/Best-README-Template/blob/main/LICENSE.txt
+[license-url]: https://github.com/Zerin-emm/Best-README-Template/blob/main/LICENSE
 [product-screenshot]: images/screenshot.png
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/

@@ -6,7 +6,7 @@
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![Unlicense 许可证][license-shield]][license-url]
+[![Apache-2.0 许可证][license-shield]][license-url]
 
 
 
@@ -193,7 +193,7 @@ _更多示例请参阅[使用文档](https://example.com)_
 
 ## 许可证
 
-本项目依据 Unlicense 许可证发布，更多信息请参阅 `LICENSE.txt`。
+本项目依据 Apache License 2.0 许可证发布，更多信息请参阅 `LICENSE`。
 
 <p align="right">(<a href="#readme-top">返回顶部</a>)</p>
 
@@ -235,7 +235,7 @@ _更多示例请参阅[使用文档](https://example.com)_
 [issues-shield]: https://img.shields.io/github/issues/Zerin-emm/Best-README-Template.svg?style=for-the-badge
 [issues-url]: https://github.com/Zerin-emm/Best-README-Template/issues
 [license-shield]: https://img.shields.io/github/license/Zerin-emm/Best-README-Template.svg?style=for-the-badge
-[license-url]: https://github.com/Zerin-emm/Best-README-Template/blob/main/LICENSE.txt
+[license-url]: https://github.com/Zerin-emm/Best-README-Template/blob/main/LICENSE
 [product-screenshot]: images/screenshot.png
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/

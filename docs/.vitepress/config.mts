@@ -36,7 +36,7 @@ export default defineConfig({
       { icon: 'github', link: 'https://github.com/Zerin-emm/Best-README-Template' }
     ],
     footer: {
-      message: '基于 Unlicense 许可证开源',
+      message: '基于 Apache-2.0 许可证开源',
       copyright: 'Copyright © Zerin-emm & Best-README-Template contributors'
     },
     search: {
